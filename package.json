@@ -23,7 +23,7 @@
   "license": "GPL-3.0-only",
   "dependencies": {
     "@fortawesome/fontawesome-free": "^7.3.1",
-    "alpinejs": "^3.17.5",
+    "alpinejs": "^3.17.6",
     "bootstrap": "^5.3.9",
     "chart.js": "^4.6.3",
     "nord": "^0.2.1",
