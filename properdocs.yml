@@ -48,7 +48,7 @@ theme:
 extra:
   analytics:
     provider: google
-    property: UA-63534466-3
+    property: G-SN7W1BB09F
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/llaumgui
