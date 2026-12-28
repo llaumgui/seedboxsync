@@ -176,8 +176,8 @@ importers:
         specifier: ^5.3.9
         version: 5.3.9(@popperjs/core@2.11.8)
       chart.js:
-        specifier: ^4.6.3
-        version: 4.6.3
+        specifier: ^4.6.4
+        version: 4.6.4
       nord:
         specifier: ^0.2.1
         version: 0.2.1
@@ -617,8 +617,8 @@ packages:
   change-case@5.4.4:
     resolution: {integrity: sha512-HRQyTk2/YPEkt9TnUPbOpr64Uw3KOicFWPVBb+xiHvd6eBx/qPr9xqfBFDT8P2vWsvvz4jbEkfDe71W3VyNu2w==}
 
-  chart.js@4.6.3:
-    resolution: {integrity: sha512-KbF9XJ3USE/eqhh5yNJh5fNIu/yDtVabYaNk2SueG86wpmN4XPAp+EAiOsTMQWdvnhUEDfvqd3RJuM37cWEKXg==}
+  chart.js@4.6.4:
+    resolution: {integrity: sha512-gY/VvLgTTN1lLn3CPDjkaNp3SGj8rYbE0mQy3DAGJO4Gi8wyRz3045j8srUntjZpJCwErHBJ/bww1X9OGnZdAQ==}
     engines: {pnpm: '>=12'}
 
   chokidar@5.0.0:
@@ -1534,7 +1534,7 @@ snapshots:
 
   change-case@5.4.4: {}
 
-  chart.js@4.6.3:
+  chart.js@4.6.4:
     dependencies:
       '@kurkle/color': 0.6.6
 
