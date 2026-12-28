@@ -2043,11 +2043,11 @@ wheels = [
 
 [[package]]
 name = "peewee"
-version = "4.5.3"
+version = "4.5.4"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/6f/85/8142c26b9942e2993fdcd9163089a8531ac255aecef1ca4cc1b611e8d193/peewee-4.5.3.tar.gz", hash = "sha256:434576afaf806428a01f84af74c42fde59372c4f6a6eba26d9b5372113344a8a", size = 821823, upload-time = "2026-10-07T11:49:35.855Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/aa/ab/958d74a7d81423b2ff245bb282435464704681d1c747352b1574b35ec4de/peewee-4.5.4.tar.gz", hash = "sha256:253ecdbb820bf1c5627d93310046c0664c7cd71c28b663059d9017287a329e46", size = 829410, upload-time = "2026-12-22T15:24:21.903Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/76/e3/1f3847b62db730a58c6f6d689c060d7228721f3a66e612a27cda297e875a/peewee-4.5.3-py3-none-any.whl", hash = "sha256:4c5db9d2a3c4ae9a5725b229c29af51dbd063193f3a6c03b837974a90e44548c", size = 194532, upload-time = "2026-10-07T11:49:34.153Z" },
+    { url = "https://files.pythonhosted.org/packages/1d/6f/d28cb32e86c75c89ee18cab76178d7ee32ef276ff298a4555eed8713d5ec/peewee-4.5.4-py3-none-any.whl", hash = "sha256:813a5241a495cdc6fbd55b169d381491cd0062cdc82ccda05a9d8f51f69607d0", size = 199385, upload-time = "2026-12-22T15:24:20.894Z" },
 ]
 
 [[package]]
