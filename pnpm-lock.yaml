@@ -195,8 +195,8 @@ importers:
         specifier: ^10.17.0
         version: 10.17.0
       eslint-plugin-package-json:
-        specifier: ^1.15.2
-        version: 1.15.2(eslint@10.17.0)
+        specifier: ^1.15.3
+        version: 1.15.3(eslint@10.17.0)
       globals:
         specifier: ^17.15.1
         version: 17.15.1
@@ -211,9 +211,6 @@ importers:
         version: 5.1.1(@vitest/coverage-v8@5.1.1)(vite@8.4.6(sass@1.109.0))
 
 packages:
-
-  '@altano/repository-tools@2.1.3':
-    resolution: {integrity: sha512-XziG37d1GILC6KDfGyormXDGXra8yGhJ5ux/QqhQZ0HtDrJ6pzxjVeZDtI1ikfnOMrPju5WkmnmRL4OujOVPLA==}
 
   '@babel/helper-string-parser@7.29.14':
     resolution: {integrity: sha512-CXvKMFvM80ihI7Vox9jb+kQjnyjESQNPM+vB7U0Zz6TWuZA+Z/FL0QPMH300h33qJtIx+REeBhXqWOPW48TcAQ==}
@@ -675,8 +672,8 @@ packages:
       '@eslint/json':
         optional: true
 
-  eslint-plugin-package-json@1.15.2:
-    resolution: {integrity: sha512-5B+ijxhFw4ojtKZwalRfSMjPygyEQbUfi/nvNuNKG7VD8eDgU8e0jlwMrCBx1+CAxzHT+erJdEmgTXEDJAFYag==}
+  eslint-plugin-package-json@1.15.3:
+    resolution: {integrity: sha512-37UjGQj00mbmTqxKtufEt3tu0/H7WmqBGLNxgsB6X6e8Ncq6urAiRJFMBDP5It32x/SlJ3E2NaGXe/i1q3UcNQ==}
     engines: {node: ^22.22.2 || >=24.15.0}
     peerDependencies:
       '@eslint/json': '>=1.0.0'
@@ -1223,8 +1220,6 @@ packages:
 
 snapshots:
 
-  '@altano/repository-tools@2.1.3': {}
-
   '@babel/helper-string-parser@7.29.14': {}
 
   '@babel/helper-validator-identifier@7.29.7': {}
@@ -1569,9 +1564,8 @@ snapshots:
       esquery: 1.7.0
       jsonc-eslint-parser: 3.3.0
 
-  eslint-plugin-package-json@1.15.2(eslint@10.17.0):
+  eslint-plugin-package-json@1.15.3(eslint@10.17.0):
     dependencies:
-      '@altano/repository-tools': 2.1.3
       '@types/estree': 1.0.10
       change-case: 5.4.4
       detect-indent: 8.0.0
