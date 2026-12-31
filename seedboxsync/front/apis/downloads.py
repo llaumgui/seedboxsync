@@ -240,7 +240,7 @@ class Downloads(Resource):
                 .dicts()
                 .get()
             )
-        except Download.DoesNotExist:  # type: ignore[attr-defined]
+        except Download.DoesNotExist:
             api.abort(404, f"Download {id} doesn't exist")
 
         return self.build_envelope(select, type="Download")

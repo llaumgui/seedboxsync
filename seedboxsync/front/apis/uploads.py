@@ -190,7 +190,7 @@ class Uploads(Resource):
                 .get()
             )
 
-        except Torrent.DoesNotExist:  # type: ignore[attr-defined]
+        except Torrent.DoesNotExist:
             api.abort(404, f"Upload {id} doesn't exist")
 
         return self.build_envelope(select, type="Upload")

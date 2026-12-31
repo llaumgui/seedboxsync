@@ -91,7 +91,7 @@ def apikeys_delete(apikey_id: int) -> str | Response:
     form = EmptyCSRFForm()
     try:
         apikey = ApiKey.get(ApiKey.id == apikey_id)
-    except ApiKey.DoesNotExist:  # type: ignore[attr-defined]
+    except ApiKey.DoesNotExist:
         abort(404, f"API key id {apikey_id} doesn't exist.")
 
     if form.validate_on_submit():

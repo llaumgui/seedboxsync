@@ -110,7 +110,7 @@ class TaskStatuses(Resource):
                 .dicts()
                 .get()
             )
-        except TaskStatus.DoesNotExist:  # type: ignore[attr-defined]
+        except TaskStatus.DoesNotExist:
             api.abort(404, f"TaskStatus {key} doesn't exist")
 
         return self.build_envelope(select, type="TaskStatus")

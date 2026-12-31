@@ -46,7 +46,7 @@ def cli(ctx: Context) -> None:
             .dicts()
             .first()
         )
-    except TaskStatus.DoesNotExist:  # type: ignore[attr-defined]
+    except TaskStatus.DoesNotExist:
         exit_code = 1
 
     if heartbeat is None:
