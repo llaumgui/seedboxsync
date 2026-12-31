@@ -1146,11 +1146,11 @@ wheels = [
 
 [[package]]
 name = "huey"
-version = "3.5.5"
+version = "3.5.6"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/cc/75/51da4e5388f27a5a32f5a81059a8a3f607c4bc1af82bb506294ef8f7a474/huey-3.5.5.tar.gz", hash = "sha256:27ad6ea17379603f3f6e97e71771f94ffbf74484dd5b73b9472c9f2bab8d884e", size = 624444, upload-time = "2026-12-11T03:58:28.709Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/3c/c8/ea608ef9b51d3541fe144e633f4460c3595c516e321de1ffc43ef1deb717/huey-3.5.6.tar.gz", hash = "sha256:f75de387a7d05636087b5e671a7a0e6ef325e42b295afa494c3ae1b9a0bd90ec", size = 625842, upload-time = "2026-12-27T15:46:00.146Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/8a/64/98a3d8a26dc6625b081798d39beea47f72763855536bfc90626a040cd1ae/huey-3.5.5-py3-none-any.whl", hash = "sha256:753d8b45b5a1c4051260a4083c2a69fd1ad67fa6828399a853e90a94e5a9fa7d", size = 138251, upload-time = "2026-12-11T03:58:27.618Z" },
+    { url = "https://files.pythonhosted.org/packages/b0/7f/5abff4f2383ad6e0c9de7b69970fe96b912900b057f3aadd5d88b7eb4e54/huey-3.5.6-py3-none-any.whl", hash = "sha256:4225879b06d3009fd6b058707d2faca091a52e0fdfb3b107a3313768f580b8f4", size = 139460, upload-time = "2026-12-27T15:45:58.856Z" },
 ]
 
 [[package]]
